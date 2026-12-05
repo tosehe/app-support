@@ -1,0 +1,61 @@
+:root {
+  color-scheme: light;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 100%;
+  color: #192b3b;
+  background: #f2f5f8;
+  --ink: #192b3b;
+  --muted: #43586a;
+  --accent: #075375;
+  --border: #d6e1e9;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; line-height: 1.7; overflow-wrap: anywhere; }
+
+a { color: var(--accent); text-underline-offset: 0.22em; }
+a:focus-visible { outline: 3px solid #166c98; outline-offset: 4px; }
+.skip:not(:focus) { position: absolute; inset-inline-start: -10000px; }
+.skip:focus { display: block; padding: 0.5rem 1rem; }
+
+.wrap { width: min(100% - 2rem, 54rem); margin-inline: auto; }
+header { background: #fff; border-bottom: 1px solid var(--border); }
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  padding-block: 0.6rem;
+  gap: 0.4rem 1rem;
+}
+.brand { color: var(--ink); font-weight: 700; text-decoration: none; padding-block: 0.45rem; }
+nav { display: flex; flex-wrap: wrap; gap: 0.25rem 0.9rem; }
+nav a { display: inline-flex; align-items: center; min-height: 2.75rem; }
+nav [aria-current="page"] { font-weight: 700; }
+
+main { padding-block: clamp(1.3rem, 5vw, 3.1rem); }
+h1, h2, h3 { line-height: 1.3; }
+h1 { margin: 0; font-size: clamp(1.65rem, 6vw, 2.75rem); }
+h2 { margin: 0 0 1rem; font-size: clamp(1.3rem, 4vw, 1.75rem); }
+h3 { margin: 1.6rem 0 0.45rem; font-size: 1.12rem; }
+p { margin: 0.55rem 0 0; }
+.muted { color: var(--muted); }
+.language { margin-top: 0.45rem; }
+.panel {
+  margin: 1.25rem 0;
+  padding: clamp(1rem, 4vw, 2.1rem);
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 1rem;
+}
+.panel:last-child { margin-bottom: 0; }
+.panel section:first-of-type h3 { margin-top: 0; }
+.directory { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); gap: 0.8rem; }
+.directory a { display: block; padding: 0.85rem 1rem; border: 1px solid var(--border); border-radius: 0.65rem; font-weight: 650; }
+.directory a:hover { background: #edf6fa; }
+.contact { border-left: 4px solid #087095; background: #edf6fa; padding: 0.8rem 1rem; margin-bottom: 1.2rem; }
+footer { border-top: 1px solid var(--border); padding-block: 0.8rem 1.4rem; color: var(--muted); }
+@media (max-width: 32rem) { .header-inner { display: block; } .brand { display: inline-block; } }
+
+#sales-ja dt { font-weight: 650; margin-top: 0.85rem; }
+#sales-ja dd { margin: 0.2rem 0 0; }
