@@ -40,6 +40,7 @@
       <section id="diagnostic-log">
         <h3>診断ログ（Web操作等の記録）</h3>
         <p>表示や画面遷移の問題を調べるため、バージョン、操作時刻、遷移の種類や結果などを診断ログとして端末内に自動で記録します。Webページの識別には変換済みの識別子を使い、URLの原文、認証情報、Cookieは診断ログに含めません。アプリは直近72時間、最大512 KiBの保持上限に従って古い記録を整理します。</p>
+        <p>iCloud同期の問題を調べるため、変換済みの識別子、フォルダや所属の削除状態、同期処理の結果、受信した変更の件数、同期処理の進行状況なども記録します。フォルダ名、フィードURL、Apple Accountの識別情報は診断ログに含めません。</p>
         <p>診断ログが運営者に自動送信されることはありません。設定の「アプリ情報」にある「不具合を報告」から、診断ログを添付して報告するか、添付せずに報告するか、ログを保存・共有するかを選べます。添付を選び、アプリ内でメールを作成できる場合は、メール作成画面に診断ログ（TERN-Diagnostic-Log.jsonl）と添付についての説明が追加されます。添付なしを選んだ場合はログを添付しません。</p>
         <p>ログを保存・共有する場合は利用者が保存先や共有先を選びます。運営者は、利用者がサポートへの送付を選んだログを受領した場合に限り、そのログを問題の調査に利用します。操作方法は<a href="support.html#report-problem">不具合の報告方法</a>をご覧ください。</p>
       </section>
@@ -89,6 +90,7 @@
       <section id="diagnostic-log-en">
         <h3>Diagnostic log (including web activity)</h3>
         <p>To help diagnose display and navigation issues, the app automatically records details such as the app version, event time, navigation type, and outcome in a diagnostic log on your device. The log represents webpages with derived identifiers and excludes raw URLs, credentials, and cookies. The app trims older records to keep the log within a 72-hour retention limit and a maximum size of 512 KiB.</p>
+        <p>To investigate iCloud synchronization issues, diagnostic logs also record transformed identifiers, folder and membership deletion status, synchronization results, counts of received changes, and synchronization progress. Folder names, feed URLs, and Apple Account identifiers are not included in diagnostic logs.</p>
         <p>The diagnostic log is never sent to us automatically. In the app information section of Settings, the option to report a problem lets you choose whether to report with the diagnostic log, report without it, or save or share it. If you choose to attach the log and the in-app email composer is available, the draft includes the diagnostic log (TERN-Diagnostic-Log.jsonl) and an explanation of the attachment. If you choose to report without the log, it is not attached.</p>
         <p>If you save or share the log, you choose its destination. We use a diagnostic log to investigate an issue only if you choose to send it to support and we receive it. See <a href="support.html#report-problem-en">how to report a problem</a> for instructions.</p>
       </section>
